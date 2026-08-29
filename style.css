@@ -1,0 +1,612 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #FFFFFF;
+    color: #ffffff;
+    font-family: Helvetica,arial, sans-serif;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    background: #F8F9FA;
+    
+}
+
+a {
+    text-decoration: none;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.navbar a{
+     color: black;
+
+}
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navbar a:hover{
+    text-decoration: underline;
+    transform: scale(1.25);
+}
+
+
+.image {
+    width: 180px;
+    height: 100px;
+    object-fit: cover;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 70px 8%;
+    box-sizing: border-box;
+
+}
+
+
+.hero h1 {
+    font-size: 100px;
+   color: #1F2937;
+    margin: 0 0 20px;
+}
+
+.hero p {
+    font-size: 40px;
+    margin: 0 0 30px;
+    color: #5B6472;
+}
+
+.get-started {
+    padding: 12px 25px;
+    font-size: 30px;
+    background: #F4B942;
+    
+}
+
+.get-started a{
+
+    color: #1F2937;
+}
+
+.get-started:hover{
+    cursor: pointer;
+    transform: scale(1.5);
+    background-color: #faa805;
+}
+
+.section-heading{
+    color: #5B6472;
+    font-size: 16px;
+ 
+
+}
+
+.about {
+    min-height: 70%;
+    padding: 5% 8%;
+    box-sizing: border-box;
+
+       
+}
+
+html {
+    scroll-padding-top: 120px;
+}
+
+.about h2 {
+    font-size: 48px;
+    color: #222222;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.about h3 {
+    font-size: 32px;
+    color: #222222;
+    margin-top: 45px;
+    margin-bottom: 20px;
+}
+
+
+.about p {
+    max-width: 1000px;
+    color: #5B6472;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+
+.philosophy {
+    display: flex;
+    gap: 25px;
+    margin-top: 20px;
+    color: #222222;
+}
+
+#services {
+    min-height: 70%;
+    padding: 5% 8%;
+    box-sizing: border-box;
+}
+
+#services h2 {
+    font-size: 48px;
+    color: #222222;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.service-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.service-card {
+    flex: 1;
+    padding: 30px;
+    background: #F8F9FA;
+    text-align: center;
+}
+
+.service-card:hover{
+    cursor: pointer;
+    transform:translateY(5px);
+    box-shadow: 0 4px 8px rgb(85, 84, 84);
+}
+
+
+.service-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    font-size: 25px;
+    color: #222222;
+    margin: 10px 0 15px;
+}
+
+.service-card p {
+    color: #5B6472;
+    font-size: 16px;
+}
+
+
+#contact {
+    min-height: 70%;
+    padding: 5% 8%;
+    box-sizing: border-box;
+}
+
+.contact-us h2 {
+    font-size: 48px;
+    color: #222222;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+
+form{
+    font-size: 25px;
+    color: #222222;
+    margin: 10px 0 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+   
+}
+
+form button {
+    display: block;
+    margin: 20px auto ;
+    width: 200px;
+    height: 55px;
+    font-size: 18px;
+    background-color: #F4B942;
+    color: #FFFFFF;
+}
+
+form button:hover{
+    cursor: pointer;
+    transform: scale(1.5);
+}
+
+
+.footer {
+    background-color: #b0c0d7;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-left{
+    color: #222222;
+    padding-left: 5%;
+
+} 
+
+.social-links {
+    display: flex;
+    gap: 20px;
+    padding-right: 5%;
+}
+
+
+
+body.dark-theme {
+    background-color: #0B1638;
+    color: #FFFFFF;
+}
+
+body.dark-theme .navigation{
+    background-color: #070d20;
+}
+
+body.dark-theme .header {
+    background-color: #111C3A;
+}
+
+body.dark-theme .navbar a {
+    color: #FFFFFF;
+}
+
+
+body.dark-theme .hero h1 {
+    color: #FFFFFF;
+}
+
+body.dark-theme .hero p {
+    color: #D1D5DB;
+}
+
+
+body.dark-theme .section-heading {
+    color: #D1D5DB;
+}
+
+
+body.dark-theme .about h2,
+body.dark-theme .about h3 {
+    color: #FFFFFF;
+}
+
+body.dark-theme .about p {
+    color: #D1D5DB;
+}
+
+body.dark-theme .philosophy {
+    color: #FFFFFF;
+}
+
+
+body.dark-theme #services h2 {
+    color: #FFFFFF;
+}
+
+body.dark-theme .service-card {
+    background-color: #111C3A;
+}
+
+body.dark-theme .service-card h3 {
+    color: #FFFFFF;
+}
+
+body.dark-theme .service-card p {
+    color: #D1D5DB;
+}
+
+
+body.dark-theme .contact-us h2 {
+    color: #FFFFFF;
+}
+
+body.dark-theme form {
+    color: #FFFFFF;
+}
+
+body.dark-theme input,
+body.dark-theme textarea {
+    color: #222222;
+    border: 1px solid #5B6472;
+}
+
+
+body.dark-theme .footer {
+    background-color: #03050b;
+}
+
+body.dark-theme .footer-left {
+    color: #FFFFFF;
+}
+
+body.dark-theme .social-links a {
+    color: #FFFFFF;
+}
+
+
+.mode-toggle {
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    font-size: 20px;
+}
+
+.menu-toggle{
+    display:none;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+
+/*Tablet*/
+
+@media (max-width: 1024px) {
+
+    .navigation {
+        padding: 0 5%;
+    }
+
+    .navbar {
+        gap: 20px;
+    }
+
+    .hero {
+        padding: 60px 5%;
+    }
+
+    .hero h1 {
+        font-size: 70px;
+    }
+
+    .hero p {
+        font-size: 30px;
+    }
+
+    .about,
+    #services,
+    #contact {
+        padding: 6% 5%;
+    }
+
+    .about h2,
+    #services h2,
+    .contact-us h2 {
+        font-size: 40px;
+    }
+
+    .service-grid {
+        gap: 20px;
+    }
+
+    .service-card {
+        padding: 20px;
+    }
+
+
+}
+
+
+/* Mobile*/
+ 
+
+@media (max-width: 768px) {
+
+
+    .navigation {
+        padding: 0 20px;
+    }
+
+    .navbar {
+        display: none;
+        position: absolute;
+        top: 100px;
+        left: 0;
+        width: 100%;
+        background-color: #F8F9FA;
+        flex-direction: column;
+        gap: 20px;
+        padding: 25px 0;
+    }
+
+    .navbar.active {
+        display: flex;
+    }
+
+    
+
+    .menu-toggle {
+        display: block;
+        font-size: 25px;
+        border: none;
+        background: transparent;
+        cursor: pointer;
+    }
+
+
+    .mode-toggle {
+        font-size: 20px;
+    }
+    
+    .toggle{
+        display: flex;
+    }
+
+    .hero {
+        min-height: 90vh;
+        padding: 50px 20px;
+    }
+
+    .hero h1 {
+        font-size: 50px;
+    }
+
+    .hero p {
+        font-size: 24px;
+    }
+
+    .get-started {
+        font-size: 20px;
+        padding: 10px 20px;
+    }
+
+    .get-started:hover {
+        transform: scale(1.05);
+    }
+
+
+    .about,
+    #services,
+    #contact {
+        padding: 50px 20px;
+    }
+
+    .about h2,
+    #services h2,
+    .contact-us h2 {
+        font-size: 36px;
+        margin-bottom: 35px;
+    }
+
+    .about h3 {
+        font-size: 26px;
+    }
+
+    .about p {
+        font-size: 16px;
+    }
+
+    .philosophy {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+
+    .service-grid {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .service-card {
+        width: 100%;
+    }
+
+    form {
+        font-size: 18px;
+    }
+
+    form button {
+        width: 180px;
+    }
+
+    form button:hover {
+        transform: scale(1.05);
+    }
+
+    
+
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 25px 0;
+        text-align: center;
+    }
+
+    .footer-left {
+        padding-left: 0;
+    }
+
+    .social-links {
+        padding-right: 0;
+    }
+
+    body.dark-theme .navbar {
+        background-color: #070d20;
+    }
+
+    .navbar a {
+    display: none;
+    }
+
+    .navbar.active a {
+    display: block;
+    }
+}
+
+
+/* Small Mobile*/
+
+@media (max-width: 480px) {
+
+    .image {
+        width: 130px;
+        height: 75px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 20px;
+    }
+
+    .get-started {
+        font-size: 18px;
+    }
+
+    .about h2,
+    #services h2,
+    .contact-us h2 {
+        font-size: 30px;
+    }
+
+    .about h3 {
+        font-size: 23px;
+    }
+
+    .service-icon {
+        font-size: 35px;
+    }
+
+    form button {
+        width: 160px;
+    }
+
+    .toggle{
+        display: flex;
+    }
+
+    .navbar a {
+    display: none;
+    }
+
+    .navbar.active a {
+    display: block;
+    }
+
+}
